@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glow Up de Férias da Ana ✨</title>
+<meta name="theme-color" content="#e9defa">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fdfbf6; --ink:#3a3442; --mut:#7d7688; --line:#ece7f1; --card:#ffffff;
+  --blush:#ece3f8; --rose:#a48ad6; --rose-d:#7c63b8; --soft:#f6f2fb;
+  --peach:#ffe2cc; --peach-d:#d9773a; --yellow:#fff1b8; --yellow-d:#b88a10;
+  --mint:#d6f0dd; --mint-d:#3f8f5c; --sky:#d6e8fa; --sky-d:#3f78b5;
+  --lilac:#e9defa; --lilac-d:#7c63b8; --pink:#fbdbe7; --pink-d:#c45a86;
+  color-scheme:light;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.script{font-family:"Pinyon Script",cursive;font-weight:400}
+.serif{font-family:"Cormorant Garamond",serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* HERO */
+.hero{background:linear-gradient(120deg,#ffd9c2 0%,#ffeeb0 24%,#cdeed6 48%,#cfe3fa 72%,#e3d3fa 100%);text-align:center;padding:clamp(36px,6vw,70px) 0 clamp(70px,9vw,100px);position:relative;overflow:hidden}
+.hero h1{margin:0;color:#fff;font-size:clamp(58px,11vw,128px);line-height:1;text-shadow:0 2px 4px rgba(90,70,140,.25),0 2px 22px rgba(90,70,140,.45)}
+.hero .yr{display:block;font-family:"Cormorant Garamond",serif;font-weight:500;color:#fff;font-size:clamp(28px,5vw,54px);letter-spacing:.06em;margin-top:4px;text-shadow:0 2px 14px rgba(90,70,140,.3)}
+.spark{position:absolute;color:#fff;opacity:.85;font-size:22px;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+.env{width:84px;height:84px;margin:-46px auto 0;position:relative;background:#fff;border-radius:22px;display:grid;place-items:center;font-size:48px;box-shadow:0 10px 26px rgba(90,70,140,.15)}
+.title{text-align:center;margin:14px 0 4px;font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:-.01em}
+.quote{max-width:760px;margin:14px auto 0;background:var(--soft);border-radius:14px;padding:14px 20px;display:flex;gap:14px;align-items:center}
+.quote b{border-left:3px solid var(--ink);height:28px}
+.quote p{margin:0;font-size:17px}
+
+/* COUNTDOWN */
+.count{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:760px;margin:22px auto 0}
+.count div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-align:center}
+.count .n{font:600 38px/1 "Cormorant Garamond",serif;color:var(--rose-d)}
+.count div:nth-child(1){background:var(--peach);border-color:#fbd0b3}.count div:nth-child(1) .n{color:var(--peach-d)}
+.count div:nth-child(2){background:var(--mint);border-color:#bfe5c9}.count div:nth-child(2) .n{color:var(--mint-d)}
+.count div:nth-child(3){background:var(--sky);border-color:#bcd8f5}.count div:nth-child(3) .n{color:var(--sky-d)}
+.count small{display:block;color:var(--mut);font-size:13.5px;font-weight:600}
+.vbar{max-width:760px;margin:12px auto 0}
+.vbar .b{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.vbar .b i{display:block;height:100%;background:linear-gradient(90deg,#ffc9a3,#ffe58a,#a9e0b8,#a9cdf3,#c6adf0);border-radius:6px;transition:width .6s}
+.vbar small{display:block;text-align:center;color:var(--mut);font-size:13px;margin-top:5px}
+
+/* SECTION HEAD */
+section{margin-top:clamp(36px,5vw,56px)}
+.sh{display:flex;align-items:baseline;gap:12px;margin:0 0 14px;flex-wrap:wrap}
+.sh h2{margin:0;font:600 clamp(40px,5vw,52px)/1 "Pinyon Script",cursive;color:var(--rose-d)}
+#hoje .sh h2{color:var(--peach-d)}#conquistas .sh h2{color:var(--sky-d)}#desafio .sh h2{color:var(--mint-d)}#calendario .sh h2{color:var(--lilac-d)}
+.sh p{margin:0;color:var(--mut);font-size:15px}
+
+/* TODAY */
+.today{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:20px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 8px 24px rgba(90,70,140,.06)}
+.dnav{display:flex;align-items:center;gap:6px}
+.dnav h3{flex:1;margin:0;text-align:center;font:600 21px/1.2 "Cormorant Garamond",serif}
+.nb{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--soft);cursor:pointer;font-size:20px;line-height:1;color:var(--rose-d)}
+.nb:hover{background:var(--blush)}
+.todaybtn{display:block;margin:6px auto 0;border:0;background:none;color:var(--rose-d);font-weight:700;font-size:14px;cursor:pointer;min-height:32px;text-decoration:underline;text-underline-offset:3px}
+.todaybtn[hidden]{display:none}
+.meter{position:relative;width:180px;height:180px;margin:12px auto 6px}
+.meter svg{width:100%;height:100%;transform:rotate(-90deg)}
+.meter .in{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.meter .pc{font:600 46px/1 "Cormorant Garamond",serif;color:var(--rose-d)}
+.meter small{display:block;color:var(--mut);font-size:13px;font-weight:600;margin-top:2px}
+.msg{text-align:center;margin:0 0 6px;font-size:15px;color:var(--mut);min-height:23px}
+.blk{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.blk h4{margin:0 0 8px;font:700 13px/1.2 Nunito,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--mut)}
+.moods{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.mood{border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:6px 0 4px;cursor:pointer;display:flex;flex-direction:column;align-items:center;font-size:26px;line-height:1.1;min-height:56px}
+.mood span{font-size:10.5px;color:var(--mut);font-weight:700;margin-top:3px}
+.mood[aria-pressed=true]{background:var(--yellow);border-color:#e9cf6a}
+.chal{background:linear-gradient(135deg,var(--peach),var(--yellow));border-radius:16px;padding:14px;margin-top:2px}
+.chal .lb{font:700 12px Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--peach-d)}
+.chal p{margin:4px 0 10px;font-size:16.5px;font-weight:700;line-height:1.35}
+.grat input{width:100%;border:0;border-bottom:1px dashed #d8cdea;background:transparent;padding:8px 2px 8px 26px;font-size:15px;min-height:42px}
+.grat input:focus{outline:none;border-bottom-color:var(--rose)}
+.grat label{position:relative;display:block}
+.grat label::before{content:"♡";position:absolute;left:4px;top:9px;color:var(--pink-d)}
+.grat label:nth-of-type(2)::before{color:var(--sky-d)}.grat label:nth-of-type(3)::before{color:var(--mint-d)}
+
+/* CHECK */
+.ck{display:flex;align-items:center;gap:12px;padding:7px 4px;cursor:pointer;border-radius:10px;min-height:44px;position:relative}
+.ck:hover{background:var(--soft)}
+.ck input{position:absolute;opacity:0;width:1px;height:1px}
+.ck .bx{flex:none;width:26px;height:26px;border:2px solid color-mix(in srgb,var(--ac,var(--rose)) 45%,#fff);border-radius:8px;display:grid;place-items:center;background:#fff;transition:.2s}
+.ck .bx::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) scale(0);margin-top:-3px;transition:.2s}
+.ck input:checked+.bx{background:var(--ac,var(--rose));border-color:var(--ac,var(--rose))}
+.ck input:checked+.bx::after{transform:rotate(45deg) scale(1)}
+.ck input:focus-visible+.bx{outline:3px solid var(--rose);outline-offset:2px}
+.ck .tx{flex:1;font-size:15.5px}
+.ck input:checked~.tx{color:var(--mut);text-decoration:line-through;text-decoration-color:#cfc6dc}
+.ck .del{border:0;background:none;color:var(--mut);cursor:pointer;font-size:18px;width:32px;height:32px;border-radius:50%;opacity:.6}
+.ck .del:hover{opacity:1;background:var(--blush)}
+
+/* CATEGORY CARDS */
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 24px rgba(90,70,140,.06)}
+.cat .cv{height:110px;display:grid;place-items:center;position:relative}
+.cat .cv h3{margin:0;padding:0 40px;text-align:center;color:#fff;font:400 clamp(32px,3.4vw,42px)/1.05 "Pinyon Script",cursive;text-shadow:0 2px 12px rgba(60,40,90,.35)}
+.cat .cv .em{position:absolute;right:14px;bottom:10px;font-size:26px;opacity:.9}
+.cat .cv .sp{position:absolute;color:#fff;font-size:16px}
+.cv.c1{background:linear-gradient(135deg,#ffc8a8,#ffb8a0 50%,#ffd59a)}
+.cv.c2{background:linear-gradient(135deg,#9fdcb4,#a8e0c8 50%,#bfe6a8)}
+.cv.c3{background:linear-gradient(135deg,#b9a3ec,#c7b3f0 50%,#a9c6f2)}
+.cv.c4{background:linear-gradient(135deg,#ffd96a,#ffe08f 50%,#ffc79a)}
+.cat.k1{--ac:#ef9a66}.cat.k2{--ac:#5fb57e}.cat.k3{--ac:#9479d6}.cat.k4{--ac:#e0ad1f}
+.cat .hd span{color:var(--ac)}
+.chal .ck{--ac:var(--peach-d)}
+.cat .bd{padding:10px 14px 14px}
+.cat .hd{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 6px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.cat .hd b{font-size:15px}
+.cat .hd span{font-size:13px;color:var(--mut);font-weight:700}
+.add{display:flex;gap:6px;margin-top:6px}
+.add input{flex:1;border:1px dashed #d8cdea;background:var(--bg);border-radius:12px;padding:0 12px;min-height:40px;font-size:14.5px}
+.add button{border:0;background:var(--soft);color:var(--rose-d);border-radius:12px;padding:0 14px;font-weight:800;cursor:pointer;min-height:40px}
+.add button:hover{background:var(--blush)}
+.water{display:flex;align-items:center;gap:4px;padding:8px 4px;flex-wrap:wrap}
+.water .wl{flex:1 0 100%;font-size:15.5px;display:flex;justify-content:space-between}
+.water .wl span{color:var(--mut);font-size:13px;font-weight:700}
+.cup{width:34px;height:40px;border:0;background:none;cursor:pointer;padding:0;font-size:24px;filter:grayscale(1) opacity(.35);transition:.2s}
+.cup.on{filter:none}
+.cup:hover{transform:translateY(-2px)}
+
+/* STREAK + BADGES */
+.stk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.stk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.stk .n{font:600 40px/1 "Cormorant Garamond",serif;color:var(--rose-d)}
+.stk div:nth-child(1){background:var(--peach)}.stk div:nth-child(1) .n{color:var(--peach-d)}.stk div:nth-child(2){background:var(--yellow)}.stk div:nth-child(2) .n{color:var(--yellow-d)}.stk div:nth-child(3){background:var(--lilac)}.stk div:nth-child(4){background:var(--mint)}.stk div:nth-child(4) .n{color:var(--mint-d)}
+.stk div{border-color:transparent}
+.stk small{display:block;color:var(--mut);font-size:13px;font-weight:700;margin-top:4px}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.bdg{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 10px;text-align:center}
+.bdg .ic{width:58px;height:58px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;font-size:30px;background:var(--soft)}
+.bdg b{display:block;font-size:14.5px}
+.bdg small{display:block;color:var(--mut);font-size:12.5px;line-height:1.35;margin-top:2px}
+.bdg.lock .ic{filter:grayscale(1);opacity:.45}
+.bdg.lock b{color:var(--mut)}
+.bdg.got{--bc:var(--lilac)}.bdg.got:nth-child(5n+1){--bc:var(--peach)}.bdg.got:nth-child(5n+2){--bc:var(--yellow)}.bdg.got:nth-child(5n+3){--bc:var(--mint)}.bdg.got:nth-child(5n+4){--bc:var(--sky)}
+.bdg.got{border-color:color-mix(in srgb,var(--bc) 70%,#ccc);background:linear-gradient(180deg,#fff,color-mix(in srgb,var(--bc) 40%,#fff))}
+.bdg.got .ic{background:var(--bc);box-shadow:0 0 0 3px #fff,0 0 0 5px color-mix(in srgb,var(--bc) 80%,#999)}
+
+/* CHALLENGE GRID */
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ct{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:10px 12px;font-size:13.5px;line-height:1.35;text-align:left;cursor:pointer;min-height:92px;display:flex;flex-direction:column;gap:4px}
+.ct{--tc:var(--lilac);--td:var(--lilac-d)}.ct:nth-child(5n+1){--tc:var(--peach);--td:var(--peach-d)}.ct:nth-child(5n+2){--tc:var(--yellow);--td:var(--yellow-d)}.ct:nth-child(5n+3){--tc:var(--mint);--td:var(--mint-d)}.ct:nth-child(5n+4){--tc:var(--sky);--td:var(--sky-d)}
+.ct .d{font:600 20px/1 "Cormorant Garamond",serif;color:var(--td)}
+.ct{border-top:4px solid var(--tc)}
+.ct.done{background:var(--tc);border-color:var(--tc)}
+.ct.done .d::after{content:" ✓";font-family:Nunito,sans-serif;font-size:14px;font-weight:800}
+.ct.fut{opacity:.55}
+.ct.cur{box-shadow:0 0 0 2px var(--td)}
+
+/* CALENDAR */
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;max-width:620px}
+.cal .wd{text-align:center;font-size:12px;font-weight:800;color:var(--mut);padding-bottom:2px}
+.cal .mo{grid-column:1/-1;font:600 22px "Cormorant Garamond",serif;margin-top:10px}
+.dy{aspect-ratio:1;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:14px;font-weight:700;position:relative;padding:0}
+.dy small{font-size:13px;line-height:1;min-height:13px}
+.dy.sel{outline:2px solid var(--ink);outline-offset:1px}
+.dy.now{border-color:var(--rose);border-width:2px}
+.dy.fut{color:#c9b6c0;cursor:default}
+.lg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:10px}
+.lg i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:5px;vertical-align:-1px}
+
+/* FOOTER */
+footer{margin:56px 0 0;padding:28px 0 40px;border-top:1px solid var(--line);text-align:center;color:var(--mut);font-size:14px}
+footer details{max-width:520px;margin:0 auto;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 16px}
+footer summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--ink)}
+.set{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:6px 0 14px}
+.set label{display:flex;flex-direction:column;font-size:13px;font-weight:700}
+.set input{border:1px solid var(--line);border-radius:10px;padding:8px;min-height:42px;background:var(--bg);margin-top:3px}
+.set button{grid-column:1/-1;border:0;border-radius:12px;min-height:44px;background:var(--rose);color:#fff;font-weight:800;cursor:pointer}
+.set .reset{background:none;color:var(--mut);text-decoration:underline;font-weight:600}
+.foot-script{font:400 34px/1 "Pinyon Script",cursive;color:var(--lilac-d);margin:22px 0 4px}
+
+/* TOAST + CONFETTI */
+.toast{visibility:hidden;position:fixed;left:50%;bottom:22px;transform:translate(-50%,140%);background:var(--ink);color:#fff;padding:12px 20px;border-radius:30px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.2);transition:transform .35s;z-index:50;max-width:90vw;text-align:center}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+.cf{position:fixed;top:-30px;pointer-events:none;z-index:60;font-size:22px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+
+@media(max-width:900px){.today{grid-template-columns:1fr}.today>.panel{max-width:520px;width:100%;margin:0 auto}}
+@media(max-width:680px){.cats{grid-template-columns:1fr}.stk{grid-template-columns:repeat(2,minmax(0,1fr))}.count .n{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="spark" style="left:12%;top:22%">✦</span>
+  <span class="spark" style="left:80%;top:18%;animation-delay:1s">✧</span>
+  <span class="spark" style="left:70%;top:72%;animation-delay:2s">✦</span>
+  <span class="spark" style="left:22%;top:70%;animation-delay:1.5s">✧</span>
+  <h1 class="script">Glow up de Férias</h1>
+  <span class="yr">2026 · 2027</span>
+</header>
+
+<div class="wrap">
+  <div class="env" aria-hidden="true">💌</div>
+  <div class="title">Planner da Ana</div>
+  <div class="quote"><span aria-hidden="true">💌</span><b aria-hidden="true"></b><p id="affirm">Está na hora de ser tudo aquilo que você sonhou ser.</p></div>
+
+  <div class="count" aria-live="polite">
+    <div><span class="n" id="cDay">1</span><small id="cDayLb">dia de férias</small></div>
+    <div><span class="n" id="cLeft">0</span><small>dias pela frente</small></div>
+    <div><span class="n" id="cTot">0</span><small>dias de férias ao todo</small></div>
+  </div>
+  <div class="vbar"><div class="b"><i id="vFill" style="width:0"></i></div><small id="vTxt"></small></div>
+
+  <!-- TODAY -->
+  <section id="hoje">
+    <div class="sh"><h2>meu dia</h2><p>Marque as caixinhas e veja seu brilho crescer ✨</p></div>
+    <div class="today">
+      <div class="panel">
+        <div class="dnav">
+          <button class="nb" id="prev" aria-label="Dia anterior">‹</button>
+          <h3 id="dLabel">hoje</h3>
+          <button class="nb" id="next" aria-label="Próximo dia">›</button>
+        </div>
+        <button class="todaybtn" id="goToday" hidden>voltar para hoje</button>
+        <div class="meter">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb98f"/><stop offset=".35" stop-color="#ffd966"/><stop offset=".65" stop-color="#8fd3a6"/><stop offset="1" stop-color="#9c86e0"/></linearGradient></defs>
+            <circle cx="60" cy="60" r="52" fill="none" stroke="#f1ecf6" stroke-width="10"/>
+            <circle id="ring" cx="60" cy="60" r="52" fill="none" stroke="url(#gr)" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" style="transition:stroke-dashoffset .6s"/>
+          </svg>
+          <div class="in"><div><span class="pc" id="pct">0%</span><small id="pctSub">0 de 0 hábitos</small></div></div>
+        </div>
+        <p class="msg" id="msg"></p>
+
+        <div class="blk">
+          <h4>Como estou me sentindo</h4>
+          <div class="moods" id="moods"></div>
+        </div>
+
+        <div class="blk">
+          <h4>Desafio do dia</h4>
+          <div class="chal">
+            <div class="lb" id="chLb">Dia 1 de 30</div>
+            <p id="chTx"></p>
+            <label class="ck" style="padding:2px 0"><input type="checkbox" id="chCk"><span class="bx"></span><span class="tx">Desafio cumprido!</span></label>
+          </div>
+        </div>
+
+        <div class="blk grat">
+          <h4>3 coisas boas de hoje</h4>
+          <label><span class="sr" hidden>Gratidão 1</span><input id="g0" placeholder="Sou grata por…" maxlength="120"></label>
+          <label><span class="sr" hidden>Gratidão 2</span><input id="g1" placeholder="Hoje eu gostei de…" maxlength="120"></label>
+          <label><span class="sr" hidden>Gratidão 3</span><input id="g2" placeholder="Uma coisa linda que vi…" maxlength="120"></label>
+        </div>
+      </div>
+
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <!-- STREAK & BADGES -->
+  <section id="conquistas">
+    <div class="sh"><h2>conquistas</h2><p>Um dia conta para a sequência quando você marca pelo menos metade dos hábitos.</p></div>
+    <div class="stk">
+      <div><span class="n" id="sCur">0</span><small>🔥 dias seguidos</small></div>
+      <div><span class="n" id="sBest">0</span><small>⭐ maior sequência</small></div>
+      <div><span class="n" id="sPerf">0</span><small>💯 dias perfeitos</small></div>
+      <div><span class="n" id="sChal">0</span><small>🎯 desafios feitos</small></div>
+    </div>
+    <div class="badges" id="badges"></div>
+  </section>
+
+  <!-- 30 DAY CHALLENGE -->
+  <section id="desafio">
+    <div class="sh"><h2>desafio de 30 dias</h2><p>Uma missão nova a cada dia das férias. Toque em uma para ir até aquele dia.</p></div>
+    <div class="cg" id="cg"></div>
+  </section>
+
+  <!-- CALENDAR -->
+  <section id="calendario">
+    <div class="sh"><h2>minhas férias</h2><p>Cada dia ganha cor conforme seu brilho. Toque para abrir o dia.</p></div>
+    <div class="cal" id="cal"></div>
+    <div class="lg">
+      <span><i style="background:#fff;border:1px solid var(--line)"></i>nada ainda</span>
+      <span><i style="background:#fff1b8"></i>começou</span>
+      <span><i style="background:#b9e2c4"></i>metade ou mais</span>
+      <span><i style="background:#9479d6"></i>dia perfeito</span>
+    </div>
+  </section>
+
+  <footer>
+    <details>
+      <summary>⚙️ Ajustar as datas das férias</summary>
+      <form class="set" id="setF">
+        <label>Primeiro dia<input type="date" id="sStart" required></label>
+        <label>Último dia<input type="date" id="sEnd" required></label>
+        <button type="submit">Salvar datas</button>
+        <button type="button" class="reset" id="resetB">Apagar tudo e começar do zero</button>
+      </form>
+    </details>
+    <div class="foot-script">você brilha, Ana</div>
+    <div>Tudo fica salvo neste aparelho e neste navegador. 💗</div>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+"use strict";
+const KEY="glowup-ana-v1";
+const DEF_START="2026-12-08", DEF_END="2027-01-31";
+
+const CATS=[
+ {id:"auto",name:"autocuidado",sub:"Autocuidado e skincare",em:"🧴",cls:"c1",k:"k1",items:[
+   ["a1","Lavar o rosto de manhã e à noite"],["a2","Passar protetor solar"],["a3","Hidratante no rosto e no corpo"],["a4","Escovar os dentes e passar fio dental"],["a5","Cuidar do cabelo com carinho"],["a6","Dormir no horário combinado"]]},
+ {id:"corpo",name:"corpo",sub:"Corpo e movimento",em:"🌿",cls:"c2",k:"k2",water:true,items:[
+   ["b1","Comer uma fruta"],["b2","30 minutos de movimento (dançar, nadar, pedalar…)"],["b3","Alongar por 5 minutos"],["b4","Brincar ou passear ao ar livre"]]},
+ {id:"mente",name:"mente & coração",sub:"Mente e coração",em:"💜",cls:"c3",k:"k3",items:[
+   ["c1","Ler por 15 minutos"],["c2","Leitura da Bíblia ou oração"],["c3","Escrever no meu diário"],["c4","Falar uma afirmação positiva no espelho"]]},
+ {id:"casa",name:"casa & criatividade",sub:"Casa e criatividade",em:"🎨",cls:"c4",k:"k4",items:[
+   ["d1","Arrumar a cama"],["d2","Deixar o quarto organizado"],["d3","Ajudar em casa"],["d4","Fazer algo criativo"],["d5","1 hora sem tela"]]}
+];
+const WATER_GOAL=8;
+
+const MOODS=[["😍","radiante"],["😊","feliz"],["😌","em paz"],["😴","cansada"],["😢","triste"],["😤","brava"]];
+
+const CHAL=[
+ "Escreva uma carta para a Ana do fim das férias e guarde num envelope",
+ "Monte uma playlist com as suas músicas favoritas do verão",
+ "Fique 2 horas sem celular e anote tudo o que você fez",
+ "Aprenda uma receita simples com alguém da família",
+ "Organize uma gaveta ou prateleira do seu quarto",
+ "Faça um piquenique (pode ser na sala!)",
+ "Leia 20 páginas de um livro novo",
+ "Desenhe ou pinte algo que te deixa feliz",
+ "Faça uma surpresa gentil para alguém da casa",
+ "Aprenda uma coreografia nova",
+ "Escreva 10 coisas que você ama em você",
+ "Assista ao pôr do sol com calma",
+ "Faça um mural dos sonhos (vision board) para 2027",
+ "Mande uma mensagem carinhosa para alguém que você não vê há tempo",
+ "Faça um dia de spa em casa: máscara, pés na água e música calma",
+ "Aprenda 10 palavras em outro idioma",
+ "Tire fotos aesthetic de 5 coisas bonitas da sua casa",
+ "Faça 15 minutos de alongamento com música calma",
+ "Escreva um poema ou uma história curta",
+ "Separe 3 coisas que você não usa mais para doar",
+ "Prepare um lanche gostoso e bonito",
+ "Faça uma caminhada observando a natureza",
+ "Monte um look novo só com roupas que você já tem",
+ "Escreva 10 metas e sonhos para 2027",
+ "Faça uma pulseira, um colar ou outro artesanato",
+ "Passe um dia inteiro sem reclamar de nada",
+ "Elogie 3 pessoas de verdade",
+ "Decore e organize o seu cantinho de estudos",
+ "Aprenda algo novo com um vídeo educativo",
+ "Escreva uma carta de gratidão para alguém da família"
+];
+
+const AFFIRM=[
+ "Está na hora de ser tudo aquilo que você sonhou ser.",
+ "Eu sou gentil comigo mesma, todos os dias.",
+ "Pequenos passos todos os dias criam grandes mudanças.",
+ "Eu brilho do meu jeito, e o meu jeito é lindo.",
+ "Eu sou capaz de aprender qualquer coisa que eu quiser.",
+ "Hoje eu escolho ser feliz e espalhar alegria.",
+ "Meu corpo é forte e merece cuidado e carinho.",
+ "Eu sou amada, querida e muito importante.",
+ "Não preciso ser perfeita, só preciso continuar.",
+ "Cada dia é uma nova chance de florescer."
+];
+
+const BADGES=[
+ {ic:"🌱",n:"Primeiro passo",d:"Completou o primeiro dia",t:s=>s.good>=1},
+ {ic:"🔥",n:"Pegando fogo",d:"3 dias seguidos",t:s=>s.best>=3},
+ {ic:"⭐",n:"Uma semana brilhando",d:"7 dias seguidos",t:s=>s.best>=7},
+ {ic:"👑",n:"Rainha da constância",d:"14 dias seguidos",t:s=>s.best>=14},
+ {ic:"💯",n:"Dia perfeito",d:"Marcou 100% em um dia",t:s=>s.perfect>=1},
+ {ic:"💎",n:"Brilho de diamante",d:"5 dias perfeitos",t:s=>s.perfect>=5},
+ {ic:"💧",n:"Super hidratada",d:"8 copos de água em 5 dias",t:s=>s.water>=5},
+ {ic:"💌",n:"Coração grato",d:"Gratidão escrita em 7 dias",t:s=>s.grat>=7},
+ {ic:"📚",n:"Leitora",d:"Leu em 10 dias",t:s=>s.read>=10},
+ {ic:"🎯",n:"Desafiante",d:"10 desafios cumpridos",t:s=>s.chal>=10},
+ {ic:"🏆",n:"Glow up completo",d:"Os 30 desafios cumpridos",t:s=>s.chal30>=30},
+ {ic:"🌈",n:"Diário de emoções",d:"Registrou o humor em 10 dias",t:s=>s.mood>=10}
+];
+
+/* ---------- storage ---------- */
+let S;
+function load(){
+  try{S=JSON.parse(localStorage.getItem(KEY))||null}catch(e){S=null}
+  if(!S||typeof S!=="object")S={};
+  S.start=S.start||DEF_START;S.end=S.end||DEF_END;S.custom=S.custom||[];S.days=S.days||{};S.hidden=S.hidden||[];
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+/* ---------- dates ---------- */
+const pad=n=>String(n).padStart(2,"0");
+const keyOf=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const parse=k=>{const[a,b,c]=k.split("-").map(Number);return new Date(a,b-1,c)};
+const addDays=(k,n)=>{const d=parse(k);d.setDate(d.getDate()+n);return keyOf(d)};
+const diff=(a,b)=>Math.round((Date.UTC(...ymd(b))-Date.UTC(...ymd(a)))/864e5);
+function ymd(k){const[a,b,c]=k.split("-").map(Number);return[a,b-1,c]}
+const todayKey=()=>keyOf(new Date());
+let cur=todayKey();
+
+function day(k){return S.days[k]||(S.days[k]={c:{},w:0,m:"",g:["","",""],ch:false})}
+function peek(k){return S.days[k]}
+
+/* ---------- habits ---------- */
+function itemsOf(cat){
+  const base=cat.items.filter(([id])=>!S.hidden.includes(id)).map(([id,t])=>({id,t,custom:false}));
+  return base.concat(S.custom.filter(c=>c.cat===cat.id).map(c=>({id:c.id,t:c.t,custom:true})));
+}
+function allIds(){const ids=[];CATS.forEach(c=>itemsOf(c).forEach(i=>ids.push(i.id)));return ids}
+function progress(k){
+  const d=peek(k),ids=allIds(),total=ids.length+1; // +1 = water
+  if(!d)return{done:0,total,p:0};
+  let done=ids.filter(id=>d.c[id]).length+(d.w>=WATER_GOAL?1:0);
+  return{done,total,p:total?done/total:0};
+}
+
+/* ---------- render: categories ---------- */
+const $=id=>document.getElementById(id);
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+function renderCats(){
+  const d=peek(cur)||{c:{},w:0};
+  $("cats").innerHTML=CATS.map(cat=>{
+    const items=itemsOf(cat);
+    const n=items.filter(i=>d.c[i.id]).length+(cat.water&&d.w>=WATER_GOAL?1:0);
+    const tot=items.length+(cat.water?1:0);
+    let html=`<article class="cat ${cat.k}"><div class="cv ${cat.cls}"><span class="sp" style="left:18%;top:22%">✦</span><span class="sp" style="right:22%;top:18%">✧</span><h3>${cat.name}</h3><span class="em" aria-hidden="true">${cat.em}</span></div><div class="bd"><div class="hd"><b>${cat.sub}</b><span>${n}/${tot}</span></div>`;
+    if(cat.water){
+      html+=`<div class="water"><div class="wl">Beber ${WATER_GOAL} copos de água<span>${d.w||0}/${WATER_GOAL}</span></div>`;
+      for(let i=1;i<=WATER_GOAL;i++)html+=`<button class="cup${(d.w||0)>=i?" on":""}" data-cup="${i}" aria-label="${i} ${i>1?"copos":"copo"} de água" aria-pressed="${(d.w||0)>=i}">💧</button>`;
+      html+=`</div>`;
+    }
+    html+=items.map(i=>`<label class="ck"><input type="checkbox" data-id="${i.id}" ${d.c[i.id]?"checked":""}><span class="bx"></span><span class="tx">${esc(i.t)}</span><button class="del" data-del="${i.id}" data-custom="${i.custom}" aria-label="Remover ${esc(i.t)}" title="Remover">×</button></label>`).join("");
+    html+=`<form class="add" data-cat="${cat.id}"><input placeholder="Adicionar um hábito meu…" maxlength="60" aria-label="Novo hábito em ${cat.sub}"><button type="submit">+</button></form></div></article>`;
+    return html;
+  }).join("");
+}
+
+/* ---------- render: today panel ---------- */
+function renderToday(){
+  const t=todayKey(), d=peek(cur)||{c:{},w:0,m:"",g:["","",""],ch:false};
+  const dt=parse(cur);
+  let lbl=dt.toLocaleDateString("pt-BR",{weekday:"long",day:"numeric",month:"long"});
+  if(cur===t)lbl="hoje · "+dt.toLocaleDateString("pt-BR",{day:"numeric",month:"long"});
+  lbl=lbl.charAt(0).toUpperCase()+lbl.slice(1);
+  $("dLabel").textContent=lbl;
+  $("goToday").hidden=cur===t;
+  $("next").disabled=cur>=t;$("next").style.opacity=cur>=t?.35:1;
+
+  const pr=progress(cur);
+  $("ring").style.strokeDashoffset=(326.7*(1-pr.p)).toFixed(1);
+  $("pct").textContent=Math.round(pr.p*100)+"%";
+  $("pctSub").textContent=`${pr.done} de ${pr.total} hábitos`;
+  const p=pr.p;
+  $("msg").textContent=p===0?"Vamos começar? Um passinho de cada vez 🌷":p<.5?"Você já começou a brilhar ✨":p<1?"Mais da metade! Que orgulho 💗":"Dia perfeito! Você arrasou 👑";
+
+  $("moods").innerHTML=MOODS.map(([e,n])=>`<button class="mood" data-mood="${e}" aria-pressed="${d.m===e}" aria-label="${n}">${e}<span>${n}</span></button>`).join("");
+
+  const idx=diff(S.start,cur);
+  if(idx<0){$("chLb").textContent="Antes das férias";$("chTx").textContent="Os desafios começam no primeiro dia de férias 💌";$("chCk").disabled=true}
+  else{
+    const round=Math.floor(idx/30)+1,n=idx%30;
+    $("chLb").textContent=`Dia ${n+1} de 30`+(round>1?` · rodada ${round}`:"");
+    $("chTx").textContent=CHAL[n];$("chCk").disabled=false;
+  }
+  $("chCk").checked=!!d.ch;
+  for(let i=0;i<3;i++)$("g"+i).value=(d.g&&d.g[i])||"";
+  $("affirm").textContent=AFFIRM[((diff("2026-01-01",cur)%AFFIRM.length)+AFFIRM.length)%AFFIRM.length];
+}
+
+/* ---------- stats ---------- */
+function stats(){
+  const t=todayKey(), ids=allIds();
+  let good=0,perfect=0,water=0,grat=0,read=0,chal=0,mood=0;
+  Object.keys(S.days).forEach(k=>{
+    if(k>t)return;
+    const d=S.days[k],pr=progress(k);
+    if(pr.p>=.5)good++; if(pr.p>=1)perfect++;
+    if(d.w>=WATER_GOAL)water++;
+    if(d.g&&d.g.some(x=>x&&x.trim()))grat++;
+    if(d.c.c1)read++; if(d.ch)chal++; if(d.m)mood++;
+  });
+  // challenges 1..30 (first round)
+  let chal30=0;for(let i=0;i<30;i++){const d=peek(addDays(S.start,i));if(d&&d.ch)chal30++}
+  // current streak
+  let cs=0,k=t; if(progress(k).p<.5)k=addDays(k,-1);
+  while(progress(k).p>=.5){cs++;k=addDays(k,-1)}
+  // best streak over all recorded days
+  let best=0,run=0;const keys=Object.keys(S.days).filter(x=>x<=t).sort();
+  if(keys.length){let k2=keys[0];while(k2<=t){if(progress(k2).p>=.5){run++;best=Math.max(best,run)}else run=0;k2=addDays(k2,1)}}
+  return{good,perfect,water,grat,read,chal,chal30,cur:cs,best:Math.max(best,cs),mood};
+}
+
+let prevBadges=null;
+function renderStats(){
+  const s=stats();
+  $("sCur").textContent=s.cur;$("sBest").textContent=s.best;$("sPerf").textContent=s.perfect;$("sChal").textContent=s.chal;
+  const got=BADGES.map(b=>b.t(s));
+  $("badges").innerHTML=BADGES.map((b,i)=>`<div class="bdg ${got[i]?"got":"lock"}"><div class="ic" aria-hidden="true">${b.ic}</div><b>${b.n}</b><small>${got[i]?b.d:"🔒 "+b.d}</small></div>`).join("");
+  if(prevBadges){const nw=BADGES.filter((b,i)=>got[i]&&!prevBadges[i]);if(nw.length){toast(`Nova conquista: ${nw[0].ic} ${nw[0].n}!`);confetti(["⭐","✨","💛","💙"])}}
+  prevBadges=got;
+}
+
+/* ---------- countdown ---------- */
+function renderCount(){
+  const t=todayKey(),tot=diff(S.start,S.end)+1,idx=diff(S.start,t);
+  $("cTot").textContent=tot;
+  if(idx<0){$("cDay").textContent=-idx;$("cDayLb").textContent=-idx===1?"dia para as férias":"dias para as férias";$("cLeft").textContent=tot;$("vFill").style.width="0%";$("vTxt").textContent="As férias ainda vão começar 💌"}
+  else if(idx>=tot){$("cDay").textContent=tot;$("cDayLb").textContent="dias de férias vividos";$("cLeft").textContent=0;$("vFill").style.width="100%";$("vTxt").textContent="As férias acabaram. Que glow up! 👑"}
+  else{$("cDay").textContent=(idx+1)+"º";$("cDayLb").textContent="dia de férias";$("cLeft").textContent=tot-idx-1;const p=(idx+1)/tot;$("vFill").style.width=(p*100).toFixed(1)+"%";$("vTxt").textContent=`${Math.round(p*100)}% das férias · ${parse(S.start).toLocaleDateString("pt-BR",{day:"numeric",month:"short"})} até ${parse(S.end).toLocaleDateString("pt-BR",{day:"numeric",month:"short"})}`}
+}
+
+/* ---------- challenge grid ---------- */
+function renderCG(){
+  const t=todayKey();
+  let h="";for(let i=0;i<30;i++){
+    const k=addDays(S.start,i),d=peek(k),done=d&&d.ch,fut=k>t;
+    h+=`<button class="ct${done?" done":""}${fut?" fut":""}${k===cur?" cur":""}" data-go="${k}" ${fut?'aria-disabled="true"':""}><span class="d">Dia ${i+1}</span>${esc(CHAL[i])}</button>`;
+  }
+  $("cg").innerHTML=h;
+}
+
+/* ---------- calendar ---------- */
+function renderCal(){
+  const t=todayKey();let h="",k=S.start,lastM=-1;
+  const wd=["D","S","T","Q","Q","S","S"];
+  while(k<=S.end){
+    const d=parse(k);
+    if(d.getMonth()!==lastM){
+      lastM=d.getMonth();
+      h+=`<div class="mo">${cap(d.toLocaleDateString("pt-BR",{month:"long",year:"numeric"}))}</div>`+wd.map(w=>`<div class="wd">${w}</div>`).join("");
+      for(let i=0;i<d.getDay();i++)h+=`<div></div>`;
+    }
+    const p=progress(k).p,fut=k>t,dd=peek(k);
+    const bg=fut?"var(--card)":p>=1?"#9479d6":p>=.5?"#b9e2c4":p>0?"#fff1b8":"var(--card)";
+    const col=p>=1&&!fut?"#fff":"";
+    h+=`<button class="dy${k===t?" now":""}${k===cur?" sel":""}${fut?" fut":""}" data-go="${k}" style="background:${bg};${col?"color:"+col:""}" aria-label="${d.toLocaleDateString("pt-BR",{day:"numeric",month:"long"})}: ${Math.round(p*100)}%" ${fut?'aria-disabled="true"':""}>${d.getDate()}<small>${dd&&dd.m?dd.m:""}</small></button>`;
+    k=addDays(k,1);
+  }
+  $("cal").innerHTML=h;
+}
+
+function renderAll(){renderToday();renderCats();renderStats();renderCount();renderCG();renderCal()}
+function refresh(){renderToday();renderStats();renderCG();renderCal();
+  // update category counters without rebuilding inputs (keeps focus)
+  const d=peek(cur)||{c:{},w:0};
+  document.querySelectorAll(".cat").forEach((el,i)=>{const cat=CATS[i],items=itemsOf(cat);const n=items.filter(x=>d.c[x.id]).length+(cat.water&&d.w>=WATER_GOAL?1:0);el.querySelector(".hd span").textContent=`${n}/${items.length+(cat.water?1:0)}`});
+}
+
+/* ---------- fx ---------- */
+let tt;function toast(m){const e=$("toast");e.textContent=m;e.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("show"),2600)}
+function confetti(set){
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  set=set||["🧡","💛","💚","💙","💜","✨","🌼"];
+  for(let i=0;i<34;i++){const s=document.createElement("span");s.className="cf";s.textContent=set[i%set.length];s.style.left=Math.random()*100+"vw";s.style.animationDuration=(2.2+Math.random()*2)+"s";s.style.animationDelay=Math.random()*.5+"s";s.style.fontSize=(16+Math.random()*16)+"px";document.body.appendChild(s);setTimeout(()=>s.remove(),5000)}
+}
+function checkPerfect(before){const after=progress(cur).p;if(before<1&&after>=1){toast("Dia perfeito! Você brilhou demais 👑");confetti()}}
+
+/* ---------- events ---------- */
+document.addEventListener("change",e=>{
+  const el=e.target;
+  if(el.matches("input[data-id]")){const b=progress(cur).p;const d=day(cur);if(el.checked)d.c[el.dataset.id]=true;else delete d.c[el.dataset.id];save();refresh();checkPerfect(b)}
+  else if(el.id==="chCk"){day(cur).ch=el.checked;save();refresh();if(el.checked){toast("Desafio cumprido! 🎯");confetti(["🎯","✨","🧡","💚"])}}
+});
+document.addEventListener("input",e=>{
+  const m=/^g([0-2])$/.exec(e.target.id);if(!m)return;
+  const d=day(cur);d.g=d.g||["","",""];d.g[+m[1]]=e.target.value;save();
+  clearTimeout(window._gs);window._gs=setTimeout(renderStats,600);
+});
+document.addEventListener("click",e=>{
+  const cup=e.target.closest("[data-cup]");
+  if(cup){const b=progress(cur).p;const d=day(cur),n=+cup.dataset.cup;d.w=(d.w===n)?n-1:n;save();renderCats();refresh();if(d.w===WATER_GOAL&&b<1)toast("Hidratada! 💧");checkPerfect(b);return}
+  const del=e.target.closest("[data-del]");
+  if(del){e.preventDefault();const id=del.dataset.del;
+    if(del.dataset.custom==="true")S.custom=S.custom.filter(c=>c.id!==id);else S.hidden.push(id);
+    save();renderCats();refresh();toast("Hábito removido");return}
+  const mood=e.target.closest("[data-mood]");
+  if(mood){const d=day(cur);d.m=d.m===mood.dataset.mood?"":mood.dataset.mood;save();refresh();return}
+  const go=e.target.closest("[data-go]");
+  if(go){if(go.getAttribute("aria-disabled")==="true"){toast("Esse dia ainda não chegou 🌙");return}cur=go.dataset.go;renderToday();renderCats();renderCG();renderCal();$("hoje").scrollIntoView();return}
+});
+$("prev").onclick=()=>{cur=addDays(cur,-1);renderToday();renderCats();renderCG();renderCal()};
+$("next").onclick=()=>{if(cur<todayKey()){cur=addDays(cur,1);renderToday();renderCats();renderCG();renderCal()}};
+$("goToday").onclick=()=>{cur=todayKey();renderToday();renderCats();renderCG();renderCal()};
+document.addEventListener("submit",e=>{
+  const f=e.target;
+  if(f.matches(".add")){e.preventDefault();const inp=f.querySelector("input"),t=inp.value.trim();if(!t)return;
+    S.custom.push({id:"u"+Date.now().toString(36),cat:f.dataset.cat,t});save();renderCats();refresh();toast("Hábito adicionado ✨");
+    const nf=document.querySelector(`.add[data-cat="${f.dataset.cat}"] input`);if(nf)nf.focus();}
+  if(f.id==="setF"){e.preventDefault();const a=$("sStart").value,b=$("sEnd").value;if(!a||!b||b<a){toast("Confira as datas 💌");return}S.start=a;S.end=b;save();renderAll();toast("Datas salvas!")}
+});
+$("resetB").onclick=()=>{
+  if(!$("resetB").dataset.armed){$("resetB").dataset.armed="1";$("resetB").textContent="Toque de novo para confirmar (apaga tudo!)";setTimeout(()=>{delete $("resetB").dataset.armed;$("resetB").textContent="Apagar tudo e começar do zero"},4000);return}
+  try{localStorage.removeItem(KEY)}catch(e){}load();prevBadges=null;cur=todayKey();setDates();renderAll();toast("Tudo novo! 🌱");
+  delete $("resetB").dataset.armed;$("resetB").textContent="Apagar tudo e começar do zero";
+};
+function setDates(){$("sStart").value=S.start;$("sEnd").value=S.end}
+
+// new day at midnight while page is open
+document.addEventListener("visibilitychange",()=>{if(!document.hidden){renderCount();renderStats()}});
+
+load();setDates();renderAll();
+})();
+</script>
+</body>
+</html>
